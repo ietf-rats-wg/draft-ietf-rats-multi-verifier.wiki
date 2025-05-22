@@ -16,8 +16,10 @@ One of the requirement that may come up from this document, may be to identify s
 
 There are three levels of Trust:
 1. Evidence Trust
+A Composite Attester Evidence comprise of many Component Attester Evidence combined together. How an aggregator trust each of the Component Evidence to form a Composite Attester Evidence is driven by other standards and is Out of Scope for this document and the IETF Draft.
 
 2. Trust among Verifiers - in a MultiVerifier System
+In order for Appraisal of Evidence from a Composite Attester, Multiple Verifiers needs to work in a coordinated manner. It is essential how communicating Verifiers trust each other.
 
 3. Trust between Verifier/Verifiers and Relying Party
 
