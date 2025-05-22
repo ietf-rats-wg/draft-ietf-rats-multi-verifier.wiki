@@ -8,8 +8,18 @@ Please refer to PR [23](https://github.com/ietf-rats/draft-deshpande-multi-verif
 Building a Multi Verifier System pose many challenges. Few are highlighted below:
 
 ## Capability Discovery
+Composite Attester is a collection of many Component Attesters. Each Component Attester may have their own Root of Trust and thus own Attesting Environment, different set of Evidence Claims. When the Evidence from a Composite Attester is received by a Lead Verifier (in a Hierarchical Pattern) or the first Verifier in a Cascaded Pattern, the Verifier needs to have the correct information about the capabilities of all the Verifier to which it can communicate. Only then it can forwards component Attester Evidence (in Hierarchical Pattern) or the Composite Evidence (in a Cascade Pattern ), to the correct Verifier. The capability discovery should be through a suitable API which a Verifier may be able to query to other Verifiers. 
 
+One of the requirement that may come up from this document, may be to identify suitable standards based discovery protocol, that may help the community in setting up a Discovery mechanism in an Inter-Operable manner.
+ 
 ## Trust Relationship
+
+There are three levels of Trust:
+1. Evidence Trust
+
+2. Trust among Verifiers - in a MultiVerifier System
+
+3. Trust between Verifier/Verifiers and Relying Party
 
 ## Signalling and Message Exchange
 
