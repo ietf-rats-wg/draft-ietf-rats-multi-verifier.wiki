@@ -30,3 +30,9 @@ Agree that Section 5.1.3 Trust Relationship shallcover signing of PAR(by CE) and
 
 `In 5.1.3, does every CV always have to trust the Lead Verifier?`
 Yes, we will go with this assumption ONLY. For now!!!
+
+
+---
+
+`In the cascade pattern, there’s no mention of whether the intermediate PARs need to be signed and/or integrity checked as they propagate around. (Again, the sec-cons has stronger statements on this, but it’s a jarring omission at the point of describing the topology).`
+For this comment, we will ONLY Reference Security Section!!!
