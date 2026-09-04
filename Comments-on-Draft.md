@@ -6,3 +6,7 @@ On Section 3 comment:
 
 `On a related note, the two use cases given are not mutually exclusive. Quite the opposite, in fact. The one in 3.2 would very likely be combined with 3.1. Worth calling this out in the text, I think.` 
 Team will not incorporate this, as it will be confusing and rat hole to say why two use cases, and also we want to avoid complexity in reference use cases..
+
+Team Agrees that Confidential Computing” and “TEE” terms are  NOT to be defined here, as it is inside Reference Use Cases...
+
+TEE may be expanded to Trusted Execution Environment(TEE) to make it more clear.
