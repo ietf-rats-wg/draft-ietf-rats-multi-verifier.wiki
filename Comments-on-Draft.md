@@ -12,3 +12,10 @@ Team Agrees that Confidential Computing” and “TEE” terms are  NOT to be de
 TEE may be expanded to Trusted Execution Environment(TEE) to make it more clear.
 
 Dangling object (Attester/RP) Commment is followed from convention used in RFC 9334, Reference Use cases.
+
+Section 4 Comments.
+
+Add inside Glossary: Composite Device ( Refer to RFC 9334)
+Layered Attester (Refer to RFC 9334)
+
+Add CE sinde the term itself rather than adding explaination
