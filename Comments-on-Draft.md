@@ -10,3 +10,5 @@ Team will not incorporate this, as it will be confusing and rat hole to say why 
 Team Agrees that Confidential Computing” and “TEE” terms are  NOT to be defined here, as it is inside Reference Use Cases...
 
 TEE may be expanded to Trusted Execution Environment(TEE) to make it more clear.
+
+Dangling object (Attester/RP) Commment is followed from convention used in RFC 9334, Reference Use cases.
