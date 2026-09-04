@@ -18,4 +18,8 @@ Section 4 Comments.
 Add inside Glossary: Composite Device ( Refer to RFC 9334)
 Layered Attester (Refer to RFC 9334)
 
-Add CE sinde the term itself rather than adding explaination
+Add CE inside the term itself rather than adding explaination
+
+Section 5:
+
+the term Component Verifier is too long to be inside the picture and also CV does not convey much so we drop the comment
