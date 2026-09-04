@@ -1,0 +1,1 @@
+1. Introduce the terms sub-entity, layer and others terms and add them to glossary and refer to RFC9334 for their precise definition.
