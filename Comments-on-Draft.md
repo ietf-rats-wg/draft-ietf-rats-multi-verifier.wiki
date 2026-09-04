@@ -1,1 +1,8 @@
 1. Introduce the terms sub-entity, layer and others terms and add them to glossary and refer to RFC9334 for their precise definition.
+
+2. Clarify Shape of Attester, Agree other comment on Section 2.
+
+On Section 3 comment:
+
+`On a related note, the two use cases given are not mutually exclusive. Quite the opposite, in fact. The one in 3.2 would very likely be combined with 3.1. Worth calling this out in the text, I think.` 
+Team will not incorporate this, as it will be confusing and rat hole to say why two use cases, and also we want to avoid complexity in reference use cases..
