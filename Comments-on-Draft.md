@@ -27,3 +27,6 @@ the term Component Verifier is too long to be inside the picture and also CV doe
 `Section 5.1 has no mention of signing of PARs or AARs. Should the PARs be signed by CVs? Will the Lead Verifier check those signatures? Does the Lead Verifier sign the final AAR (seems to me that it must do).`
 
 Agree that Section 5.1.3 Trust Relationship shallcover signing of PAR(by CE) and AAR (by LV)
+
+`In 5.1.3, does every CV always have to trust the Lead Verifier?`
+Yes, we will go with this assumption ONLY. For now!!!
