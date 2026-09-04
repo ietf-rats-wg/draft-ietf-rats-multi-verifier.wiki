@@ -36,3 +36,5 @@ Yes, we will go with this assumption ONLY. For now!!!
 
 `In the cascade pattern, there’s no mention of whether the intermediate PARs need to be signed and/or integrity checked as they propagate around. (Again, the sec-cons has stronger statements on this, but it’s a jarring omission at the point of describing the topology).`
 For this comment, we will ONLY Reference Security Section!!!
+
+Last paragrpagh of Section 5.2 ==> Add a reference to Verifier Discovery Example!!!
